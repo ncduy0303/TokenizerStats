@@ -1,0 +1,15 @@
+logs
+logs/
+.CondaPkg/
+!tokenizers.json
+stats/
+stats
+models/
+models
+smirk-gpe-*
+smirk-gpe-*/
+fig/
+*.tar.*
+archive/
+*.slurm
+*.jld2
